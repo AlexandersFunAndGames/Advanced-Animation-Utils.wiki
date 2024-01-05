@@ -1,4 +1,4 @@
-- # [Home](Home)
-- # [Setup](Setup)
-- # Animating
-- # Armour
+- ### [Home](Home)
+- ### [Setup](Setup)
+- ### Animating
+- ### Armour
