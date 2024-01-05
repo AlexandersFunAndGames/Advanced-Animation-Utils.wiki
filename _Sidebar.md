@@ -5,7 +5,7 @@
 
 <br></br>
 
-## Tutorials
+## Features
 <details>
 <summary>
 
