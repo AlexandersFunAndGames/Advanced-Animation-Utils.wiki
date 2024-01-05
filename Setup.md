@@ -1,7 +1,7 @@
 # Alexander's Advanced Animation Utils
 
 Installing and setting up Alexander's Advanced Animation Utils is extremely simple, all you need to do is follow these steps:
-* Go to the [<> Code](https://github.com/AlexandersFunAndGames/Advanced-Animation-Utils) section of this GitHub project
+* Go to the [<> Code](https://github.com/AlexandersFunAndGames/Advanced-Animation-Utils) section of this GitHub repository
 * Click the green `<> Code` button
 * Click the `Download ZIP` button
 * Unzip and open the file you just downloaded
