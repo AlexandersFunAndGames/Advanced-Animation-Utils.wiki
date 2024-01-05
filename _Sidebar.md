@@ -1,4 +1,5 @@
 - ### [Home](Home)
 - ### [Setup](Setup)
 - ### Animating
+- ### [Animated Entities](Animated Entities)
 - ### Armour
