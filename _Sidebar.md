@@ -10,7 +10,7 @@
 ### Advanced Animations
 </summary>
 
-  - #### [Animated Entities](Animated-Entities)
+  - [Animated Entities](Animated-Entities)
 
 </details>
 <details>
