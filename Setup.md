@@ -23,7 +23,7 @@ To install the Alexander's Advanced Animation Exporter Blockbench plugin, follow
 * Go to `File -> Plugins...`
 * Click the `Load Plugin from File` button (the button to the right of the search bar)
 * Select the file you downloaded
-* Click Confirm and OK
+* Click `Confirm` and `OK`
 
 Now you've installed the plugin!
 
