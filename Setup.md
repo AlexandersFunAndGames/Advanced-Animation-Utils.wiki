@@ -27,4 +27,4 @@ To install the Alexander's Advanced Animation Exporter Blockbench plugin, follow
 
 Now you've installed the plugin!
 
-When the plugin is installed, the "Animate" and "Display" tabs will be added to the Modded Entity format, and the Export menu will now have the "Export Advanced Animations" option, which you can use to export your animations
+When the plugin is installed, the `Animate` and `Display` tabs will be added to the `Modded Entity` format, and the `Export` menu will now have the `Export Advanced Animations` option, which you can use to export your animations
