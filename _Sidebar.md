@@ -3,8 +3,6 @@
 ### [Home](Home)
 ### [Setup](Setup)
 
-<br></br>
-
 ## Features
 <details>
 <summary>
@@ -22,7 +20,5 @@
 </summary>
 
 </details>
-
-<br></br>
 
 ## Misc
