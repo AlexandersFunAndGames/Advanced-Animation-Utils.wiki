@@ -12,7 +12,7 @@
 
   - [Animated Entities](Animated-Entities)
   - [Animation Trackers and Animations](Animation-Trackers-and-Animations)
-  - [AdvancedAnimator and Modifiers](AdvancedAnimator-and-Modifiers)
+  - [Animation Modifiers](Animation-Modifiers)
 
 </details>
 <details>
