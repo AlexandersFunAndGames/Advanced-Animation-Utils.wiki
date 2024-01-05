@@ -1,12 +1,14 @@
+## Home
+
 ### [Home](Home)
 ### [Setup](Setup)
 
-***
-
+<br></br>
+## Tutorials
 <details>
 <summary>
 
-### Animating
+### Advanced Animations
 </summary>
 
   - #### [Animated Entities](Animated-Entities)
@@ -15,7 +17,7 @@
 <details>
 <summary>
 
-### Armour
+### Armoured Mobs
 </summary>
 
 </details>
