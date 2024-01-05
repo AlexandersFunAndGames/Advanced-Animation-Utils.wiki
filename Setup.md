@@ -6,7 +6,7 @@ Installing and setting up Alexander's Advanced Animation Utils is extremely simp
 * Click the `Download ZIP` button
 * Unzip and open the file you just downloaded
 * Copy the `advanced_animation_utils` folder into the `src/main/java` folder in your mod's project
-* Go to your mod's FMLCommonSetupEvent (or create one if you don't already have one), and copy `AdvancedAnimationPacketHandler.register();` into it
+* Go to your mod's common setup (or create one if you don't already have one), and copy `AdvancedAnimationPacketHandler.register();` into it
 
 Now you've installed and set up Alexander's Advanced Animation Utils!
 
