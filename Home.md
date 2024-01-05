@@ -12,3 +12,11 @@ Alexander's Advanced Animation Utils is a set of utilities for Minecraft: Java E
 <p align="center">
 This wiki is here to show you what Alexander's Advanced Animations has to offer, and give some examples on how to use it
 </p>
+
+<h1 align="center">
+Warning
+</h1>
+
+<p align="center">
+Alexander's Advanced Animation Utils was made for, and is currently only confirmed to work on Minecraft 1.19.2, using the Forge modloader. You may have to make changes to Alexander's Advanced Animation Utils for it to work on other versions and modloaders
+</p>
