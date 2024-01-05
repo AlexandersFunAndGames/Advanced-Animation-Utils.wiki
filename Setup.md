@@ -10,6 +10,8 @@ Installing and setting up Alexander's Advanced Animation Utils is extremely simp
 
 Now you've installed and set up Alexander's Advanced Animation Utils!
 
+To update, just repeat steps 1 to 5
+
 <br></br>
 
 # Blockbench Plugin
