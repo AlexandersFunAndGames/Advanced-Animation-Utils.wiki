@@ -11,6 +11,7 @@
 </summary>
 
   - [Animated Entities](Animated-Entities)
+  - [Animation Trackers and Animations](Animation-Trackers-and-Animations)
 
 </details>
 <details>
