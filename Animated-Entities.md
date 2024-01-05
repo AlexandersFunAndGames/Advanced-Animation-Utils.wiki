@@ -1,5 +1,5 @@
 # Animations
-The first step of making an animated entity is to make some animations in Blockbench, you should already know how to do this
+The first step of making an animated entity is to make some animations in Blockbench, you should already know how to do that
 
 Once you've made your animations in Blockbench, go to `File -> Export -> Export Advanced Animations`, select the animations you want to export, then export them to your mod's project, the java file you've exported contains all of your animations as fields, ready to be used in your entity's model class
 
