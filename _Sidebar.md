@@ -21,6 +21,8 @@
 ### Armoured Mobs
 </summary>
 
+  - [Rendering Armour on Custom Mobs](Rendering-Armour-on-Custom-Mobs)
+
 </details>
 
 ## Misc
