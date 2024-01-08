@@ -1,0 +1,1 @@
+Usually, only mobs with `HumanoidModel`s can be made to wear armour, but with Alexander's Advanced Animation Utils, you're can make all of your mobs wear armour!
